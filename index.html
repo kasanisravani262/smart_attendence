@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📋 Smart Attendance</h1>
+        <p>Student Attendance Management</p>
+
+        <div class="form">
+            <input type="text" id="name" placeholder="Enter student name">
+            <button onclick="markAttendance()">Mark Attendance</button>
+        </div>
+
+        <h2>Attendance List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody id="attendanceList"></tbody>
+        </table>
+
+        <button class="clear" onclick="clearAttendance()">
+            Clear Attendance
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
